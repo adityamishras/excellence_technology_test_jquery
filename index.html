@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jQuery Chapters Demo</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 30px;
+        line-height: 1.6;
+      }
+      #target-box {
+        width: 250px;
+        height: 120px;
+        background-color: #3498db;
+        color: white;
+        padding: 15px;
+        margin: 20px 0;
+        border: 2px solid #2980b9;
+        position: relative;
+        border-radius: 8px;
+      }
+      .highlight {
+        border: 5px solid #e74c3c;
+        background-color: #f1c40f !important;
+        color: black;
+      }
+      .btn-group {
+        margin-bottom: 10px;
+      }
+      button {
+        padding: 8px 15px;
+        cursor: pointer;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+      }
+      #status-bar {
+        font-weight: bold;
+        color: #2c3e50;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>JavaScript Query</h2>
+    <p>Task - on jquery</p>
+
+    <div class="btn-group">
+      <button id="btn-fade">Fade Toggle</button>
+      <button id="btn-slide">Slide Toggle</button>
+      <button id="btn-animate">Animate Box</button>
+      <button id="btn-stop">Stop Animation</button>
+    </div>
+
+    <div class="btn-group">
+      <button id="btn-get-set">Set HTML Content</button>
+      <button id="btn-css">Toggle CSS Class</button>
+      <button id="btn-dimensions">Show Dimensions</button>
+    </div>
+
+    <div id="target-box">This is the jQuery Box</div>
+    <div id="status-bar">Status: Ready</div>
+    <script src="main.js"></script>
+  </body>
+</html>

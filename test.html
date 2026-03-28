@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excellence Technology Test 3/28/2026</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+        line-height: 1.6;
+      }
+      .section {
+        border-bottom: 1px solid #ccc;
+        padding: 15px 0;
+      }
+      #target-box,
+      #color-box {
+        width: 150px;
+        height: 100px;
+        background: lightblue;
+        margin: 10px 0;
+        text-align: center;
+        line-height: 100px;
+        border: 1px solid #333;
+      }
+      .highlight {
+        background-color: yellow !important;
+        border: 3px dashed red !important;
+      }
+      #dropdown-content {
+        display: none;
+        background: #eee;
+        padding: 10px;
+        width: 150px;
+        border: 1px solid #ccc;
+      }
+      .hidden-msg {
+        display: none;
+        color: green;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>JQuery Practical Solutions</h2>
+
+    <div class="section">
+      <p id="para1">This is a paragraph for Q1 and Q3.</p>
+      <button id="btn-q1">Q1: Change Text</button>
+      <button id="btn-hide">Q2: Hide Div</button>
+      <button id="btn-show">Q2: Show Div</button>
+      <button id="btn-toggle">Q3: Toggle Paragraph</button>
+      <div id="target-box">I am the Div</div>
+    </div>
+
+    <div class="section">
+      <h3>Q4: Fade Effects</h3>
+      <button id="btn-fadein">Fade In</button>
+      <button id="btn-fadeout">Fade Out</button>
+      <button id="btn-fadetoggle">Fade Toggle</button>
+      <div
+        id="fade-element"
+        style="width: 100px; height: 50px; background: orange; margin-top: 5px"
+      >
+        Fade Me
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Q5 & Q6: CSS & Classes</h3>
+      <button id="btn-css-manip">Q5: Manipulate CSS</button>
+      <button id="btn-add-class">Q6: Add Class</button>
+      <button id="btn-remove-class">Q6: Remove Class</button>
+      <div id="color-box">The Box</div>
+    </div>
+
+    <div class="section">
+      <h3>Q7: Input Handling</h3>
+      <input type="text" id="user-input" placeholder="Type something..." />
+      <button id="btn-display-val">Display Value</button>
+      <div id="display-area" style="color: blue; margin-top: 5px"></div>
+    </div>
+
+    <div class="section">
+      <h3>Q8 & Q9: Multi-Events & Chaining</h3>
+      <p id="chain-text">Interact with me (Click, DblClick, Hover)!</p>
+      <button id="btn-chain">Q9: Run Chain</button>
+    </div>
+
+    <div class="section">
+      <h3>Q10: Mini Project</h3>
+      <button id="btn-project-show">Show Message</button>
+      <p class="hidden-msg">Surprise! Double-click me to hide.</p>
+
+      <div style="margin-top: 10px">
+        <button id="btn-dropdown">Toggle Dropdown Menu</button>
+        <div id="dropdown-content">
+          <p>Menu Item 1</p>
+          <p>Menu Item 2</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="test.js"></script>
+  </body>
+</html>
